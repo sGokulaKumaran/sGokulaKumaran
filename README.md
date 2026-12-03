@@ -11,7 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-4.1-05060A?style=for-the-badge&logo=rocket&logoColor=ffd479&labelColor=1b2a66)](https://gokulakumarans.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gokula_Kumaran-05060A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzZmZTNmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=1b2a66)](https://www.linkedin.com/in/gokula-kumaran-s-503545328/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-05060A?style=for-the-badge&logo=gmail&logoColor=ff7a7a&labelColor=1b2a66)](mailto:gokulakumaran2007@gmail.com)
-[![RideWise](https://img.shields.io/badge/Live_app-RideWise-05060A?style=for-the-badge&logo=cloudflarepages&logoColor=7dffb0&labelColor=1b2a66)](https://ride-wise.pages.dev)
+[![RideWise](https://img.shields.io/badge/Live_app-RideWise-05060A?style=for-the-badge&logo=cloudflarepages&logoColor=7dffb0&labelColor=1b2a66)](https://ride-wise-blog.netlify.app)
 
 </div>
 
@@ -70,7 +70,7 @@ A navigation platform for solo and group rides.
 - Group rides with invitations, shared maps and live rider-location tracking.
 - Vehicle tracking for college buses and organizational fleets.
 
-[Live app](https://ride-wise.pages.dev) · [Watch the demo](https://drive.google.com/file/d/1E6lUD8i4y4ZnQ73IWQIi5h3QJdVsaJIH/view?usp=sharing)
+[Live app](https://ride-wise-blog.netlify.app) · [Watch the demo](https://res.cloudinary.com/ubhnc15t/video/upload/v1793038952/Ridewise_short_ad_1.mp4)
 
 </details>
 
@@ -80,7 +80,7 @@ A navigation platform for solo and group rides.
 
 A study platform for real-time doubt solving, automatic quiz generation and flashcard conversion, plus a focus timer and a performance dashboard built with Python and Streamlit.
 
-[Watch the demo](https://drive.google.com/file/d/1h8Yg5gZb3Wj7oQy8TUWKOn0tPcxKSOrQ/view?usp=sharing)
+[Watch the demo](https://res.cloudinary.com/ubhnc15t/video/upload/v1795887240/Zyqra_edits.mp4)
 
 </details>
 
@@ -90,7 +90,7 @@ A study platform for real-time doubt solving, automatic quiz generation and flas
 
 A Unity horror game with camera bobbing, trigger-based jump scares and AI-driven NPC pathfinding, plus vehicle control and interactive driving sequences.
 
-[Watch the demo](https://drive.google.com/file/d/1x6Pqo-LCrpF1eI71ZA0mjE6xw53rBKLH/view?usp=sharing)
+[Watch the demo](https://res.cloudinary.com/ubhnc15t/video/upload/v1793953109/The_Back_Exit.mp4)
 
 </details>
 
@@ -100,7 +100,7 @@ A Unity horror game with camera bobbing, trigger-based jump scares and AI-driven
 
 A high-fidelity forest with detailed terrain and texturing, procedural foliage placement, and performance tuning so it runs smoothly.
 
-[Watch the demo](https://drive.google.com/file/d/1hseqUxI7Is2xNDhZsYQF41vo1Ki_Thh2/view?usp=sharing)
+[Watch the demo](https://res.cloudinary.com/ubhnc15t/video/upload/v1795887454/forest.mp4)
 
 </details>
 
@@ -110,7 +110,7 @@ A high-fidelity forest with detailed terrain and texturing, procedural foliage p
 
 A terrain system built on Perlin noise and procedural mesh generation, with octaves, seed-based generation and terrain chunks for dynamic landscapes.
 
-[Watch the demo](https://drive.google.com/file/d/1ANXxPx5xwAo3oZAbDvCilACGcx5ArFCo/view?usp=drive_link)
+[Watch the demo](https://res.cloudinary.com/ubhnc15t/video/upload/v1795887333/Procedural_generation.mp4)
 
 </details>
 
@@ -131,10 +131,10 @@ timeline
 <br>
 
 **Playxoft Studios** · Unity Game Development Intern · Remote, June 2026
-Worked on procedural landscape generation with Unity and C#, and helped with debugging, testing and performance optimization. [Certificate](https://drive.google.com/file/d/1kctzEqwXPVOWvU2A2ORoARd3gaBNHvXX/view?usp=drive_link)
+Worked on procedural landscape generation with Unity and C#, and helped with debugging, testing and performance optimization. [Certificate](https://res.cloudinary.com/ubhnc15t/image/upload/v1796296382/Gokula_Kumaran_Intern_Game_Development.jpg)
 
 **Skiez Technologies** · Python Full Stack Developer Intern · Onsite, June to July 2026
-Built practical full-stack projects across frontend and backend with Python and modern web technologies. [Certificate](https://drive.google.com/file/d/1caz4L7BK6R6RH03b7qcw-ktyJjnLVAW0/view?usp=drive_link)
+Built practical full-stack projects across frontend and backend with Python and modern web technologies. [Certificate](https://res.cloudinary.com/ubhnc15t/image/upload/v1796296320/fullStack_intern_certificate.png)
 
 </details>
 
