@@ -61,7 +61,7 @@ public class Gokulakumarans : Developer
 Tap a quest to open it.
 
 <details open>
-<summary><b>RideWise</b> · navigation and vehicle tracking · <a href="https://ride-wise.pages.dev">live app</a></summary>
+<summary><b>RideWise</b> · navigation and vehicle tracking · <a href="https://ride-wise-blog.netlify.app">live app</a></summary>
 <br>
 
 A navigation platform for solo and group rides.
