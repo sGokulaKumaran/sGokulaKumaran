@@ -8,7 +8,7 @@
 
 <br><br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4.1-05060A?style=for-the-badge&logo=rocket&logoColor=ffd479&labelColor=1b2a66)](https://gokulakumarans.pages.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-05060A?style=for-the-badge&logo=rocket&logoColor=ffd479&labelColor=1b2a66)](https://gokulakumarans.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gokula_Kumaran-05060A?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzZmZTNmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=1b2a66)](https://www.linkedin.com/in/gokula-kumaran-s-503545328/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-05060A?style=for-the-badge&logo=gmail&logoColor=ff7a7a&labelColor=1b2a66)](mailto:gokulakumaran2007@gmail.com)
 [![RideWise](https://img.shields.io/badge/Live_app-RideWise-05060A?style=for-the-badge&logo=cloudflarepages&logoColor=7dffb0&labelColor=1b2a66)](https://ride-wise-blog.netlify.app)
